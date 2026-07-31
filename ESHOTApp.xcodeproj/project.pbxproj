@@ -1,0 +1,249 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		5387600E1DC79BF68D833597 /* ESHOTApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 393686E46624903A6670411E /* ESHOTApp.swift */; };
+		8A7AE5760256C8A506E90F55 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13F44672EB8015E27A6B4369 /* Models.swift */; };
+		61C8AEB8305FBF113E1284B0 /* TransitServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 136F23DBB3730FCFC1C3523F /* TransitServices.swift */; };
+		E6B78711C2378B89380655BE /* TransitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54C55BE60B1DCB53577A0B1E /* TransitStore.swift */; };
+		BAA241555E66B60512D8D279 /* CardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C707C94C189658C75F95697 /* CardsView.swift */; };
+		676E4D99C105F9A675614368 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F3DE4DA8EFC5CD9D556213 /* ContentView.swift */; };
+		B105F5E004AE4824087B1B04 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0198D6C3D1008630BB2DD4FC /* HomeView.swift */; };
+		9A7F48FF83E2C9E894E44E95 /* LineDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C03325165904FD6980E229E /* LineDetailView.swift */; };
+		5213D0B02C65CFEDECBB7301 /* LinesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26362F04CDE785656EE468EF /* LinesView.swift */; };
+		83D4A3096EDDD7FA68F0C2B9 /* StopDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C276A0C15FAFCA42DBA05D68 /* StopDetailView.swift */; };
+		5FFB4C9EDC7C209A10B80845 /* StopsMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51538E0BEFA9BD285B31234C /* StopsMapView.swift */; };
+		A10FFB9BAEC57D239296703B /* StopsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A77844805023DD7A4733D5E /* StopsView.swift */; };
+		3469B11433783E7ED1F0EBC8 /* Style.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A2D26C103F9C5052609CF36 /* Style.swift */; };
+		0563F4C3C88AB26DE0FF029B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 04832794DC8288BF0B0CC2B8 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		34F686D89FE98D7807DD38CB /* ESHOTApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ESHOTApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		393686E46624903A6670411E /* ESHOTApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ESHOTApp.swift; sourceTree = "<group>"; };
+		13F44672EB8015E27A6B4369 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		136F23DBB3730FCFC1C3523F /* TransitServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitServices.swift; sourceTree = "<group>"; };
+		54C55BE60B1DCB53577A0B1E /* TransitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitStore.swift; sourceTree = "<group>"; };
+		5C707C94C189658C75F95697 /* CardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardsView.swift; sourceTree = "<group>"; };
+		E5F3DE4DA8EFC5CD9D556213 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0198D6C3D1008630BB2DD4FC /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5C03325165904FD6980E229E /* LineDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineDetailView.swift; sourceTree = "<group>"; };
+		26362F04CDE785656EE468EF /* LinesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinesView.swift; sourceTree = "<group>"; };
+		C276A0C15FAFCA42DBA05D68 /* StopDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopDetailView.swift; sourceTree = "<group>"; };
+		51538E0BEFA9BD285B31234C /* StopsMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopsMapView.swift; sourceTree = "<group>"; };
+		0A77844805023DD7A4733D5E /* StopsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopsView.swift; sourceTree = "<group>"; };
+		7A2D26C103F9C5052609CF36 /* Style.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Style.swift; sourceTree = "<group>"; };
+		04832794DC8288BF0B0CC2B8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		196738691649AC2E2FD321A6 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2EB2D8158FC6EF9EB19CB439 = {isa = PBXGroup; children = ( BBE9C5466F11DB0B9779F5DF /* ESHOTApp */, 1E78B559816E575FC0BDB29C /* Products */, ); sourceTree = "<group>"; };
+		1E78B559816E575FC0BDB29C /* Products */ = {isa = PBXGroup; children = ( 34F686D89FE98D7807DD38CB /* ESHOTApp.app */, ); name = Products; sourceTree = "<group>"; };
+		BBE9C5466F11DB0B9779F5DF /* ESHOTApp */ = {isa = PBXGroup; children = ( 393686E46624903A6670411E /* ESHOTApp.swift */, BF657CFE8769AAE6C0570C29 /* Models */, A024F06580C79B7582C3806A /* Resources */, 6EE67047A4B2648DDBB08231 /* Services */, 529389268FE012CA42456275 /* ViewModels */, 58492F208780FA5EF3807E8F /* Views */, ); path = ESHOTApp; sourceTree = "<group>"; };
+		BF657CFE8769AAE6C0570C29 /* Models */ = {isa = PBXGroup; children = ( 13F44672EB8015E27A6B4369 /* Models.swift */, ); path = Models; sourceTree = "<group>"; };
+		A024F06580C79B7582C3806A /* Resources */ = {isa = PBXGroup; children = ( 04832794DC8288BF0B0CC2B8 /* Assets.xcassets */, ); path = Resources; sourceTree = "<group>"; };
+		6EE67047A4B2648DDBB08231 /* Services */ = {isa = PBXGroup; children = ( 136F23DBB3730FCFC1C3523F /* TransitServices.swift */, ); path = Services; sourceTree = "<group>"; };
+		529389268FE012CA42456275 /* ViewModels */ = {isa = PBXGroup; children = ( 54C55BE60B1DCB53577A0B1E /* TransitStore.swift */, ); path = ViewModels; sourceTree = "<group>"; };
+		58492F208780FA5EF3807E8F /* Views */ = {isa = PBXGroup; children = ( 5C707C94C189658C75F95697 /* CardsView.swift */, E5F3DE4DA8EFC5CD9D556213 /* ContentView.swift */, 0198D6C3D1008630BB2DD4FC /* HomeView.swift */, 5C03325165904FD6980E229E /* LineDetailView.swift */, 26362F04CDE785656EE468EF /* LinesView.swift */, C276A0C15FAFCA42DBA05D68 /* StopDetailView.swift */, 51538E0BEFA9BD285B31234C /* StopsMapView.swift */, 0A77844805023DD7A4733D5E /* StopsView.swift */, 7A2D26C103F9C5052609CF36 /* Style.swift */, ); path = Views; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1822280F6B0881F495C33105 /* ESHOTApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E31BA15CC04B0F0B923553D1 /* Build configuration list for PBXNativeTarget "ESHOTApp" */;
+			buildPhases = ( B0193229F5D633567D732C36 /* Sources */, 196738691649AC2E2FD321A6 /* Frameworks */, 8B0AD72DF5FB9B933D77B1AB /* Resources */, );
+			buildRules = ( );
+			dependencies = ( );
+			name = ESHOTApp;
+			productName = ESHOTApp;
+			productReference = 34F686D89FE98D7807DD38CB /* ESHOTApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9E88446A3F44B57E975BE17B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = { 1822280F6B0881F495C33105 = { CreatedOnToolsVersion = 16.0; }; };
+			};
+			buildConfigurationList = 314425BAD361EE8153704C56 /* Build configuration list for PBXProject "ESHOTApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = ( en, Base, tr, );
+			mainGroup = 2EB2D8158FC6EF9EB19CB439;
+			productRefGroup = 1E78B559816E575FC0BDB29C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ( 1822280F6B0881F495C33105 /* ESHOTApp */, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8B0AD72DF5FB9B933D77B1AB /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( 0563F4C3C88AB26DE0FF029B /* Assets.xcassets in Resources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B0193229F5D633567D732C36 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( 5387600E1DC79BF68D833597 /* ESHOTApp.swift in Sources */, 8A7AE5760256C8A506E90F55 /* Models.swift in Sources */, 61C8AEB8305FBF113E1284B0 /* TransitServices.swift in Sources */, E6B78711C2378B89380655BE /* TransitStore.swift in Sources */, BAA241555E66B60512D8D279 /* CardsView.swift in Sources */, 676E4D99C105F9A675614368 /* ContentView.swift in Sources */, B105F5E004AE4824087B1B04 /* HomeView.swift in Sources */, 9A7F48FF83E2C9E894E44E95 /* LineDetailView.swift in Sources */, 5213D0B02C65CFEDECBB7301 /* LinesView.swift in Sources */, 83D4A3096EDDD7FA68F0C2B9 /* StopDetailView.swift in Sources */, 5FFB4C9EDC7C209A10B80845 /* StopsMapView.swift in Sources */, A10FFB9BAEC57D239296703B /* StopsView.swift in Sources */, 3469B11433783E7ED1F0EBC8 /* Style.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BFD315016DE16320F7E2120C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1D8C0C6B1D22EA8C7669B263 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		75BB3D5A44EA88B6630AB580 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ESHOTApp/Resources/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arena.eshotiosapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		78E9FF212122B0C0397A6DB4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ESHOTApp/Resources/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arena.eshotiosapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		314425BAD361EE8153704C56 /* Build configuration list for PBXProject "ESHOTApp" */ = {isa = XCConfigurationList; buildConfigurations = ( BFD315016DE16320F7E2120C /* Debug */, 1D8C0C6B1D22EA8C7669B263 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E31BA15CC04B0F0B923553D1 /* Build configuration list for PBXNativeTarget "ESHOTApp" */ = {isa = XCConfigurationList; buildConfigurations = ( 75BB3D5A44EA88B6630AB580 /* Debug */, 78E9FF212122B0C0397A6DB4 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 9E88446A3F44B57E975BE17B /* Project object */;
+}
